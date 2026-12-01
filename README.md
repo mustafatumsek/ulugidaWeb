@@ -97,11 +97,6 @@ Site `http://localhost:3000`, yönetim paneli `http://localhost:3000/admin.html`
 | `SITE_URL` | Canlı adres (sitemap, canonical ve Open Graph için) |
 | `FORCE_HTTPS` | `false` verilirse HTTPS yönlendirmesi kapanır |
 
-## 🔒 Güvenlik Notları
-
-* `.env` dosyası ve çalışma zamanı verileri (`data/db.json`, `public/uploads`) repoya dahil edilmez.
-* Canlı ortamda varsayılan değerleri **mutlaka** kendi güçlü değerlerinizle değiştirin.
-* Yönetim uç noktaları JWT ile korunur.
 
 ## 🔗 Canlı Demo
 
