@@ -1,0 +1,33 @@
+# Bağımlılıklar
+node_modules/
+
+# Ortam değişkenleri ve gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Çalışma zamanı verileri (sunucuda oluşur / site içeriği)
+data/db.json
+data/db.json.tmp
+public/uploads/*
+!public/uploads/.gitkeep
+
+# Günlükler ve geçici dosyalar
+*.log
+npm-debug.log*
+*.tmp
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Yerel çalışma notları ve ham dosyalar
+context.md
+assets:images/
+
+# Dağıtım paketleri
+*.zip
